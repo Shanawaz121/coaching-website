@@ -1,4 +1,4 @@
-# Ujala Classes: coaching centre website (demo)
+# Rizvi Classes: coaching centre website (demo)
 
 Responsive website built with HTML, CSS and JavaScript (no frameworks).
 
